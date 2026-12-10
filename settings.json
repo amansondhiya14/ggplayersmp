@@ -1,7 +1,7 @@
 {
   "name": "AFK Bot",
   "bot-account": {
-    "username": "DarkZyroxBot1.0",
+    "username": "majdoorno22",
     "password": "",
     "type": "offline"
   },
@@ -20,7 +20,7 @@
   "utils": {
     "auto-auth": {
       "enabled": true,
-      "password": "DarkZyroxback"
+      "password": "aman1id"
     },
     "anti-afk": {
       "enabled": true,
@@ -32,8 +32,8 @@
       "repeat-delay": 120,
       "messages": [
         "I'm a regular player",
-        "Subscribe to DarkZyroxYt!",
-        "Join DarkZyroxYT dc server https://discord.gg/8AHzsrMquH"
+        "Subscribe to mine_gameply_yt!",
+        "Join ggplayersmp dc server https://discord.gg/8AHzsrMquH"
       ]
     },
     "chat-log": true,
